@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning on Chai Aur Code </title>
+</head>
+<body>
+    <h1>JavaScript Vdo 1 Starts....</h1>
+    <button id ="stop">Stop</button>
+</body>
+
+<script>
+        const sayAshish =function(){
+        console.log("Ashish is learning JavaScript"); 
+    }
+    setTimeout(sayAshish, 1000);
+
+    
+    const changeText = function () { 
+        document.querySelector('h1').innerHTML = "JavaScript Vdo 2 Beginns..... ";
+    }
+    const changeMe = setTimeout(changeText, 2000);
+    
+        document.querySelector('#stop').addEventListener('click', function(){
+            clearTimeout(changeMe);
+            console.log("STOPPED")
+        })
+</script>
+
+</html>

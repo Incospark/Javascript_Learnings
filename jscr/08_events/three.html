@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning on Chai Aur Code YT </title>
+</head>
+<body>
+    <h1>Chai Aur JavaScript </h1>
+    <button id ="start">Start</button>
+    <button id ="Stop">Stop</button>
+</body>
+
+<script>
+    // ** M1
+    // const saydate = function(){
+    //     console.log("Ashish is learning JavaScript", Date.now());
+    // }
+
+    // setInterval(saydate, 2000);
+
+// *** M2# 3 rd parameter -->  str in fn() Hello 
+const saydate1 = function(str){ //
+        console.log(str , Date.now());
+    }
+
+    let intervalID = null; // to store the interval ID
+
+    document.getElementById('start').addEventListener('click', function() {
+        if (intervalID === null) {   // prevent multiple intervals
+            intervalID = setInterval(saydate1, 2000, "Hello");
+        }
+    });
+
+    document.getElementById('Stop').addEventListener('click',function(){
+        clearInterval(intervalID); // to stop the setIntervalID
+        intervalID = null; // reset intervalID to allow restarting
+    }, false)
+
+
+</script>
+
+</html>
